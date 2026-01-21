@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Compra e Venda de Abelha Jataí</title>
+  <style>
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      margin: 0;
+      background: #f5f5f5;
+      color: #333;
+    }
+    header {
+      background: #f2c94c;
+      padding: 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+    }
+    section {
+      padding: 30px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    .box {
+      background: #fff;
+      padding: 20px;
+      border-radius: 8px;
+      margin-bottom: 25px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+    h2 {
+      margin-top: 0;
+      color: #8a6d00;
+    }
+    label {
+      display: block;
+      margin-top: 10px;
+      font-weight: bold;
+    }
+    input, select, textarea {
+      width: 100%;
+      padding: 10px;
+      margin-top: 5px;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+    }
+    textarea {
+      resize: vertical;
+    }
+    button {
+      margin-top: 15px;
+      padding: 12px 20px;
+      background: #27ae60;
+      color: #fff;
+      border: none;
+      border-radius: 5px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #219150;
+    }
+    .whatsapp {
+      display: inline-block;
+      margin-top: 15px;
+      padding: 12px 20px;
+      background: #25d366;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 5px;
+      font-weight: bold;
+    }
+    footer {
+      background: #333;
+      color: #fff;
+      text-align: center;
+      padding: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Mercado da Abelha Jataí</h1>
+    <p>Compra e venda de enxames, colmeias e caixas racionais</p>
+  </header>
+
+  <section>
+    <div class="box">
+      <h2>Como funciona</h2>
+      <p>
+        Este site conecta compradores e vendedores de <strong>enxames de abelha jataí</strong> e <strong>caixas racionais</strong>.
+        Para comprar ou vender, você pode preencher o formulário abaixo ou entrar em contato direto pelo WhatsApp.
+      </p>
+      <p>
+        <strong>Taxa de intermediação:</strong> o site cobra <strong>15%</strong> sobre cada venda realizada, referente ao serviço de intermediação entre comprador e vendedor.
+      </p>
+      <p>
+        <strong>Segurança na negociação:</strong> o valor da venda só é repassado ao vendedor <strong>após o comprador confirmar que recebeu o produto</strong> conforme combinado.
+      </p>
+      <a class="whatsapp" href="https://wa.me/5521993792113" target="_blank">
+        Falar direto no WhatsApp
+      </a>
+    </div>
+
+    <div class="box">
+      <h2>Formulário de Compra ou Venda</h2>
+      <form onsubmit="enviarWhatsApp(); return false;">
+        <label for="nome">Nome</label>
+        <input type="text" id="nome" name="nome" placeholder="Seu nome" required />
+
+        <label for="tipo">O que você deseja?</label>
+        <select id="tipo" name="tipo" required>
+          <option value="">Selecione</option>
+          <option value="Comprar">Comprar</option>
+          <option value="Vender">Vender</option>
+        </select>
+
+        <label for="produto">Produto</label>
+        <select id="produto" name="produto" required>
+          <option value="">Selecione</option>
+          <option value="Enxame de Abelha Jataí">Enxame de Abelha Jataí</option>
+          <option value="Caixa Racional para Jataí">Caixa Racional para Jataí</option>
+        </select>
+
+        <label for="cidade">Cidade / Estado</label>
+        <input type="text" id="cidade" name="cidade" placeholder="Ex: Rio de Janeiro - RJ" required />
+
+        <label for="descricao">Descrição</label>
+        <textarea id="descricao" name="descricao" rows="4" placeholder="Descreva detalhes do produto ou do que procura"></textarea>
+
+        <button type="submit">Enviar pelo WhatsApp</button>
+      </form>
+      <p style="font-size:14px; margin-top:10px;">
+        * Após o envio, entraremos em contato pelo WhatsApp.
+      </p>
+    </div>
+
+    <div class="box">
+      <h2>Aviso Legal – Envio e Responsabilidade</h2>
+      <p>
+        O <strong>Mercado da Abelha Jataí</strong> atua exclusivamente como <strong>intermediador</strong> das negociações entre compradores e vendedores.
+      </p>
+      <p>
+        A <strong>responsabilidade pelo envio, transporte, prazos, embalagens, logística e integridade dos enxames ou caixas</strong> é inteiramente do <strong>vendedor</strong>, salvo acordo diferente entre as partes.
+      </p>
+      <p>
+        O comprador deve verificar todas as condições antes da compra. Qualquer problema relacionado ao envio deverá ser tratado diretamente entre comprador e vendedor, com mediação do site quando necessário.
+      </p>
+    </div>
+
+    <div class="box">
+      <h2>E-book sobre Abelha Jataí</h2>
+      <p>
+        Aprenda tudo sobre criação, manejo, multiplicação e cuidados com a <strong>abelha jataí</strong>.
+      </p>
+      <ul>
+        <li>Criação do zero</li>
+        <li>Caixas racionais</li>
+        <li>Alimentação e manejo</li>
+        <li>Dicas práticas para iniciantes</li>
+      </ul>
+      <p><strong>Valor:</strong> R$ 60,00</p>
+      <p><strong>PIX:</strong> 21993792113</p>
+      <a class="whatsapp" href="https://wa.me/5521993792113?text=Tenho%20interesse%20no%20e-book%20sobre%20abelha%20jata%C3%AD" target="_blank">
+        Comprar E-book pelo WhatsApp
+      </a>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 - Mercado da Abelha Jataí</p>
+    <p>Taxa de intermediação: 15% por venda concluída</p>
+    <p>O pagamento ao vendedor é liberado somente após confirmação de recebimento pelo comprador</p>
+    <p>O site não se responsabiliza pelo transporte, envio ou manejo dos produtos negociados</p>
+    <p>Contato WhatsApp / PIX: 21 99379-2113</p>
+  </footer>
+
+  <script>
+    function enviarWhatsApp() {
+      const nome = document.getElementById('nome').value;
+      const tipo = document.getElementById('tipo').value;
+      const produto = document.getElementById('produto').value;
+      const cidade = document.getElementById('cidade').value;
+      const descricao = document.getElementById('descricao').value;
+
+      const mensagem = `Olá, me chamo ${nome}.%0A%0A` +
+        `Tenho interesse em ${tipo}.%0A` +
+        `Produto: ${produto}.%0A` +
+        `Localidade: ${cidade}.%0A%0A` +
+        `Descrição:%0A${descricao}`;
+
+      const url = `https://wa.me/5521993792113?text=${mensagem}`;
+      window.open(url, '_blank');
+    }
+  </script>
+</body>
+</html>
